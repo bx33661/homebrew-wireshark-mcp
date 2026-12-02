@@ -9,6 +9,12 @@ class WiresharkMcp < Formula
 
   head "https://github.com/bx33661/Wireshark-MCP.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/bx33661/homebrew-wireshark-mcp/releases/download/wireshark-mcp-4.1.0"
+    rebuild 1
+    sha256 cellar: :any, arm64_sequoia: "c4944e67451d0c23031ab79669f965f23abc6c959a3147d8bb2706e58a8bb2a1"
+  end
+
   depends_on "rust" => :build
   depends_on "openssl@3"
   depends_on "python@3.12"
